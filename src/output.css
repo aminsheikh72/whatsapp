@@ -439,7 +439,7 @@
     background-image: url(/src/assets);
   }
   .bg-\[url\(\/src\/assets\/imgi_23_656004425_1008747588378447_4681271289133427595_n\.png\)\] {
-    background-image: url(/src/assets/imgi_23_656004425_1008747588378447_4681271289133427595_n.png);
+    background-image: url(./src/assets/imgi_23_656004425_1008747588378447_4681271289133427595_n.png);
   }
   .bg-cover {
     background-size: cover;
